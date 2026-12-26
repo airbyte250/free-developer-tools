@@ -5,6 +5,7 @@ A curated list of the best free online developer tools, webmaster utilities, and
 ## Developer Tools
 
 ### Code Formatters & Validators
+- [BestJSON](https://bestjson.com/) - Format, validate, and minify JSON locally in the browser without an account
 - [JSON Formatter & Validator](https://icaeztool.com) - Format, validate, and beautify JSON data online
 - [HTML Validator](https://safewebtools.com) - Check HTML code for errors and standards compliance
 - [CSS Minifier](https://hrstoolbox.com) - Minify and optimize CSS for production
